@@ -28,3 +28,5 @@ clean:
 run: all
 	./$(TARGET)
 
+
+$(OBJECTS): include/card.h include/game.h
