@@ -1,0 +1,303 @@
+=== New Omi Match Started ===
+[Deal 1] Player 1 (Team 1) selected trump suit: Clubs
+[Deal 1 | Trick 1] Player 1 (Team 1) played 7 of Hearts
+[Deal 1 | Trick 1] Player 2 (Team 2) played Q of Hearts
+[Deal 1 | Trick 1] Player 3 (Team 1) played J of Hearts
+[Deal 1 | Trick 1] Player 4 (Team 2) played A of Hearts
+[Deal 1 | Trick 1] Winner: Player 4 (Team 2) | Tricks: T1=0, T2=1
+[Deal 1 | Trick 2] Player 4 (Team 2) played A of Clubs
+[Deal 1 | Trick 2] Player 1 (Team 1) played 7 of Clubs
+[Deal 1 | Trick 2] Player 2 (Team 2) played K of Clubs
+[Deal 1 | Trick 2] Player 3 (Team 1) played J of Clubs
+[Deal 1 | Trick 2] Winner: Player 4 (Team 2) | Tricks: T1=0, T2=2
+[Deal 1 | Trick 3] Player 4 (Team 2) played A of Diamonds
+[Deal 1 | Trick 3] Player 1 (Team 1) played 8 of Diamonds
+[Deal 1 | Trick 3] Player 2 (Team 2) played J of Diamonds
+[Deal 1 | Trick 3] Player 3 (Team 1) played 9 of Diamonds
+[Deal 1 | Trick 3] Winner: Player 4 (Team 2) | Tricks: T1=0, T2=3
+[Deal 1 | Trick 4] Player 4 (Team 2) played K of Hearts
+[Deal 1 | Trick 4] Player 1 (Team 1) played 8 of Hearts
+[Deal 1 | Trick 4] Player 2 (Team 2) played 10 of Hearts
+[Deal 1 | Trick 4] Player 3 (Team 1) played 10 of Clubs
+[Deal 1 | Trick 4] Winner: Player 3 (Team 1) | Tricks: T1=1, T2=3
+[Deal 1 | Trick 5] Player 3 (Team 1) played 8 of Spades
+[Deal 1 | Trick 5] Player 4 (Team 2) played 8 of Clubs
+[Deal 1 | Trick 5] Player 1 (Team 1) played 9 of Spades
+[Deal 1 | Trick 5] Player 2 (Team 2) played A of Spades
+[Deal 1 | Trick 5] Winner: Player 4 (Team 2) | Tricks: T1=1, T2=4
+[Deal 1 | Trick 6] Player 4 (Team 2) played Q of Diamonds
+[Deal 1 | Trick 6] Player 1 (Team 1) played K of Diamonds
+[Deal 1 | Trick 6] Player 2 (Team 2) played J of Spades
+[Deal 1 | Trick 6] Player 3 (Team 1) played 7 of Diamonds
+[Deal 1 | Trick 6] Winner: Player 1 (Team 1) | Tricks: T1=2, T2=4
+[Deal 1 | Trick 7] Player 1 (Team 1) played Q of Clubs
+[Deal 1 | Trick 7] Player 2 (Team 2) played Q of Spades
+[Deal 1 | Trick 7] Player 3 (Team 1) played 9 of Clubs
+[Deal 1 | Trick 7] Player 4 (Team 2) played 9 of Hearts
+[Deal 1 | Trick 7] Winner: Player 1 (Team 1) | Tricks: T1=3, T2=4
+[Deal 1 | Trick 8] Player 1 (Team 1) played 10 of Spades
+[Deal 1 | Trick 8] Player 2 (Team 2) played K of Spades
+[Deal 1 | Trick 8] Player 3 (Team 1) played 7 of Spades
+[Deal 1 | Trick 8] Player 4 (Team 2) played 10 of Diamonds
+[Deal 1 | Trick 8] Winner: Player 2 (Team 2) | Tricks: T1=3, T2=5
+[Deal 1] Outcome: Team 2 won (3-5), +2 point(s) (Trump selector: Team 1)
+[Deal 1] Match Score -> Team 1: 0 | Team 2: 2
+[Deal 2] Player 2 (Team 2) selected trump suit: Hearts
+[Deal 2 | Trick 1] Player 2 (Team 2) played K of Spades
+[Deal 2 | Trick 1] Player 3 (Team 1) played A of Spades
+[Deal 2 | Trick 1] Player 4 (Team 2) played J of Spades
+[Deal 2 | Trick 1] Player 1 (Team 1) played 10 of Spades
+[Deal 2 | Trick 1] Winner: Player 3 (Team 1) | Tricks: T1=1, T2=0
+[Deal 2 | Trick 2] Player 3 (Team 1) played Q of Hearts
+[Deal 2 | Trick 2] Player 4 (Team 2) played A of Hearts
+[Deal 2 | Trick 2] Player 1 (Team 1) played 9 of Hearts
+[Deal 2 | Trick 2] Player 2 (Team 2) played K of Hearts
+[Deal 2 | Trick 2] Winner: Player 4 (Team 2) | Tricks: T1=1, T2=1
+[Deal 2 | Trick 3] Player 4 (Team 2) played A of Clubs
+[Deal 2 | Trick 3] Player 1 (Team 1) played Q of Clubs
+[Deal 2 | Trick 3] Player 2 (Team 2) played J of Clubs
+[Deal 2 | Trick 3] Player 3 (Team 1) played 9 of Clubs
+[Deal 2 | Trick 3] Winner: Player 4 (Team 2) | Tricks: T1=1, T2=2
+[Deal 2 | Trick 4] Player 4 (Team 2) played A of Diamonds
+[Deal 2 | Trick 4] Player 1 (Team 1) played 9 of Diamonds
+[Deal 2 | Trick 4] Player 2 (Team 2) played K of Diamonds
+[Deal 2 | Trick 4] Player 3 (Team 1) played 10 of Diamonds
+[Deal 2 | Trick 4] Winner: Player 4 (Team 2) | Tricks: T1=1, T2=3
+[Deal 2 | Trick 5] Player 4 (Team 2) played 10 of Clubs
+[Deal 2 | Trick 5] Player 1 (Team 1) played K of Clubs
+[Deal 2 | Trick 5] Player 2 (Team 2) played 8 of Clubs
+[Deal 2 | Trick 5] Player 3 (Team 1) played 7 of Spades
+[Deal 2 | Trick 5] Winner: Player 1 (Team 1) | Tricks: T1=2, T2=3
+[Deal 2 | Trick 6] Player 1 (Team 1) played Q of Diamonds
+[Deal 2 | Trick 6] Player 2 (Team 2) played 8 of Hearts
+[Deal 2 | Trick 6] Player 3 (Team 1) played 7 of Hearts
+[Deal 2 | Trick 6] Player 4 (Team 2) played 8 of Diamonds
+[Deal 2 | Trick 6] Winner: Player 2 (Team 2) | Tricks: T1=2, T2=4
+[Deal 2 | Trick 7] Player 2 (Team 2) played J of Hearts
+[Deal 2 | Trick 7] Player 3 (Team 1) played 9 of Spades
+[Deal 2 | Trick 7] Player 4 (Team 2) played 10 of Hearts
+[Deal 2 | Trick 7] Player 1 (Team 1) played J of Diamonds
+[Deal 2 | Trick 7] Winner: Player 2 (Team 2) | Tricks: T1=2, T2=5
+[Deal 2 | Trick 8] Player 2 (Team 2) played 7 of Clubs
+[Deal 2 | Trick 8] Player 3 (Team 1) played 8 of Spades
+[Deal 2 | Trick 8] Player 4 (Team 2) played 7 of Diamonds
+[Deal 2 | Trick 8] Player 1 (Team 1) played Q of Spades
+[Deal 2 | Trick 8] Winner: Player 2 (Team 2) | Tricks: T1=2, T2=6
+[Deal 2] Outcome: Team 2 won (2-6), +1 point(s) (Trump selector: Team 2)
+[Deal 2] Match Score -> Team 1: 0 | Team 2: 3
+[Deal 3] Player 3 (Team 1) selected trump suit: Diamonds
+[Deal 3 | Trick 1] Player 3 (Team 1) played A of Hearts
+[Deal 3 | Trick 1] Player 4 (Team 2) played 8 of Diamonds
+[Deal 3 | Trick 1] Player 1 (Team 1) played 8 of Hearts
+[Deal 3 | Trick 1] Player 2 (Team 2) played K of Hearts
+[Deal 3 | Trick 1] Winner: Player 4 (Team 2) | Tricks: T1=0, T2=1
+[Deal 3 | Trick 2] Player 4 (Team 2) played A of Diamonds
+[Deal 3 | Trick 2] Player 1 (Team 1) played Q of Hearts
+[Deal 3 | Trick 2] Player 2 (Team 2) played 7 of Hearts
+[Deal 3 | Trick 2] Player 3 (Team 1) played J of Diamonds
+[Deal 3 | Trick 2] Winner: Player 4 (Team 2) | Tricks: T1=0, T2=2
+[Deal 3 | Trick 3] Player 4 (Team 2) played K of Diamonds
+[Deal 3 | Trick 3] Player 1 (Team 1) played 9 of Clubs
+[Deal 3 | Trick 3] Player 2 (Team 2) played 8 of Clubs
+[Deal 3 | Trick 3] Player 3 (Team 1) played 7 of Diamonds
+[Deal 3 | Trick 3] Winner: Player 4 (Team 2) | Tricks: T1=0, T2=3
+[Deal 3 | Trick 4] Player 4 (Team 2) played Q of Diamonds
+[Deal 3 | Trick 4] Player 1 (Team 1) played 9 of Spades
+[Deal 3 | Trick 4] Player 2 (Team 2) played 8 of Spades
+[Deal 3 | Trick 4] Player 3 (Team 1) played K of Spades
+[Deal 3 | Trick 4] Winner: Player 4 (Team 2) | Tricks: T1=0, T2=4
+[Deal 3 | Trick 5] Player 4 (Team 2) played 10 of Clubs
+[Deal 3 | Trick 5] Player 1 (Team 1) played Q of Clubs
+[Deal 3 | Trick 5] Player 2 (Team 2) played A of Clubs
+[Deal 3 | Trick 5] Player 3 (Team 1) played K of Clubs
+[Deal 3 | Trick 5] Winner: Player 2 (Team 2) | Tricks: T1=0, T2=5
+[Deal 3 | Trick 6] Player 2 (Team 2) played J of Clubs
+[Deal 3 | Trick 6] Player 3 (Team 1) played Q of Spades
+[Deal 3 | Trick 6] Player 4 (Team 2) played 7 of Clubs
+[Deal 3 | Trick 6] Player 1 (Team 1) played 10 of Hearts
+[Deal 3 | Trick 6] Winner: Player 2 (Team 2) | Tricks: T1=0, T2=6
+[Deal 3 | Trick 7] Player 2 (Team 2) played 10 of Spades
+[Deal 3 | Trick 7] Player 3 (Team 1) played J of Spades
+[Deal 3 | Trick 7] Player 4 (Team 2) played 9 of Diamonds
+[Deal 3 | Trick 7] Player 1 (Team 1) played A of Spades
+[Deal 3 | Trick 7] Winner: Player 4 (Team 2) | Tricks: T1=0, T2=7
+[Deal 3 | Trick 8] Player 4 (Team 2) played 10 of Diamonds
+[Deal 3 | Trick 8] Player 1 (Team 1) played J of Hearts
+[Deal 3 | Trick 8] Player 2 (Team 2) played 9 of Hearts
+[Deal 3 | Trick 8] Player 3 (Team 1) played 7 of Spades
+[Deal 3 | Trick 8] Winner: Player 4 (Team 2) | Tricks: T1=0, T2=8
+[Deal 3] Outcome: Team 2 won (0-8), +2 point(s) (Trump selector: Team 1)
+[Deal 3] Match Score -> Team 1: 0 | Team 2: 5
+[Deal 4] Player 4 (Team 2) selected trump suit: Spades
+[Deal 4 | Trick 1] Player 4 (Team 2) played A of Spades
+[Deal 4 | Trick 1] Player 1 (Team 1) played 8 of Spades
+[Deal 4 | Trick 1] Player 2 (Team 2) played 7 of Hearts
+[Deal 4 | Trick 1] Player 3 (Team 1) played Q of Spades
+[Deal 4 | Trick 1] Winner: Player 4 (Team 2) | Tricks: T1=0, T2=1
+[Deal 4 | Trick 2] Player 4 (Team 2) played K of Spades
+[Deal 4 | Trick 2] Player 1 (Team 1) played J of Spades
+[Deal 4 | Trick 2] Player 2 (Team 2) played 7 of Clubs
+[Deal 4 | Trick 2] Player 3 (Team 1) played 10 of Spades
+[Deal 4 | Trick 2] Winner: Player 4 (Team 2) | Tricks: T1=0, T2=2
+[Deal 4 | Trick 3] Player 4 (Team 2) played Q of Hearts
+[Deal 4 | Trick 3] Player 1 (Team 1) played K of Hearts
+[Deal 4 | Trick 3] Player 2 (Team 2) played A of Hearts
+[Deal 4 | Trick 3] Player 3 (Team 1) played 7 of Spades
+[Deal 4 | Trick 3] Winner: Player 3 (Team 1) | Tricks: T1=1, T2=2
+[Deal 4 | Trick 4] Player 3 (Team 1) played A of Diamonds
+[Deal 4 | Trick 4] Player 4 (Team 2) played Q of Diamonds
+[Deal 4 | Trick 4] Player 1 (Team 1) played 9 of Diamonds
+[Deal 4 | Trick 4] Player 2 (Team 2) played 8 of Clubs
+[Deal 4 | Trick 4] Winner: Player 3 (Team 1) | Tricks: T1=2, T2=2
+[Deal 4 | Trick 5] Player 3 (Team 1) played J of Diamonds
+[Deal 4 | Trick 5] Player 4 (Team 2) played 7 of Diamonds
+[Deal 4 | Trick 5] Player 1 (Team 1) played K of Diamonds
+[Deal 4 | Trick 5] Player 2 (Team 2) played J of Clubs
+[Deal 4 | Trick 5] Winner: Player 1 (Team 1) | Tricks: T1=3, T2=2
+[Deal 4 | Trick 6] Player 1 (Team 1) played 10 of Hearts
+[Deal 4 | Trick 6] Player 2 (Team 2) played Q of Clubs
+[Deal 4 | Trick 6] Player 3 (Team 1) played 8 of Diamonds
+[Deal 4 | Trick 6] Player 4 (Team 2) played J of Hearts
+[Deal 4 | Trick 6] Winner: Player 4 (Team 2) | Tricks: T1=3, T2=3
+[Deal 4 | Trick 7] Player 4 (Team 2) played 9 of Spades
+[Deal 4 | Trick 7] Player 1 (Team 1) played 8 of Hearts
+[Deal 4 | Trick 7] Player 2 (Team 2) played K of Clubs
+[Deal 4 | Trick 7] Player 3 (Team 1) played 10 of Diamonds
+[Deal 4 | Trick 7] Winner: Player 4 (Team 2) | Tricks: T1=3, T2=4
+[Deal 4 | Trick 8] Player 4 (Team 2) played 9 of Hearts
+[Deal 4 | Trick 8] Player 1 (Team 1) played 9 of Clubs
+[Deal 4 | Trick 8] Player 2 (Team 2) played A of Clubs
+[Deal 4 | Trick 8] Player 3 (Team 1) played 10 of Clubs
+[Deal 4 | Trick 8] Winner: Player 4 (Team 2) | Tricks: T1=3, T2=5
+[Deal 4] Outcome: Team 2 won (3-5), +1 point(s) (Trump selector: Team 2)
+[Deal 4] Match Score -> Team 1: 0 | Team 2: 6
+[Deal 5] Player 1 (Team 1) selected trump suit: Diamonds
+[Deal 5 | Trick 1] Player 1 (Team 1) played 7 of Diamonds
+[Deal 5 | Trick 1] Player 2 (Team 2) played 8 of Diamonds
+[Deal 5 | Trick 1] Player 3 (Team 1) played 10 of Diamonds
+[Deal 5 | Trick 1] Player 4 (Team 2) played A of Diamonds
+[Deal 5 | Trick 1] Winner: Player 4 (Team 2) | Tricks: T1=0, T2=1
+[Deal 5 | Trick 2] Player 4 (Team 2) played A of Hearts
+[Deal 5 | Trick 2] Player 1 (Team 1) played K of Hearts
+[Deal 5 | Trick 2] Player 2 (Team 2) played Q of Hearts
+[Deal 5 | Trick 2] Player 3 (Team 1) played J of Hearts
+[Deal 5 | Trick 2] Winner: Player 4 (Team 2) | Tricks: T1=0, T2=2
+[Deal 5 | Trick 3] Player 4 (Team 2) played K of Diamonds
+[Deal 5 | Trick 3] Player 1 (Team 1) played 9 of Diamonds
+[Deal 5 | Trick 3] Player 2 (Team 2) played 7 of Spades
+[Deal 5 | Trick 3] Player 3 (Team 1) played K of Clubs
+[Deal 5 | Trick 3] Winner: Player 4 (Team 2) | Tricks: T1=0, T2=3
+[Deal 5 | Trick 4] Player 4 (Team 2) played J of Spades
+[Deal 5 | Trick 4] Player 1 (Team 1) played 9 of Spades
+[Deal 5 | Trick 4] Player 2 (Team 2) played Q of Spades
+[Deal 5 | Trick 4] Player 3 (Team 1) played A of Spades
+[Deal 5 | Trick 4] Winner: Player 3 (Team 1) | Tricks: T1=1, T2=3
+[Deal 5 | Trick 5] Player 3 (Team 1) played K of Spades
+[Deal 5 | Trick 5] Player 4 (Team 2) played 8 of Hearts
+[Deal 5 | Trick 5] Player 1 (Team 1) played Q of Diamonds
+[Deal 5 | Trick 5] Player 2 (Team 2) played 8 of Spades
+[Deal 5 | Trick 5] Winner: Player 1 (Team 1) | Tricks: T1=2, T2=3
+[Deal 5 | Trick 6] Player 1 (Team 1) played J of Diamonds
+[Deal 5 | Trick 6] Player 2 (Team 2) played 7 of Hearts
+[Deal 5 | Trick 6] Player 3 (Team 1) played 10 of Spades
+[Deal 5 | Trick 6] Player 4 (Team 2) played 8 of Clubs
+[Deal 5 | Trick 6] Winner: Player 1 (Team 1) | Tricks: T1=3, T2=3
+[Deal 5 | Trick 7] Player 1 (Team 1) played 7 of Clubs
+[Deal 5 | Trick 7] Player 2 (Team 2) played A of Clubs
+[Deal 5 | Trick 7] Player 3 (Team 1) played Q of Clubs
+[Deal 5 | Trick 7] Player 4 (Team 2) played 10 of Clubs
+[Deal 5 | Trick 7] Winner: Player 2 (Team 2) | Tricks: T1=3, T2=4
+[Deal 5 | Trick 8] Player 2 (Team 2) played J of Clubs
+[Deal 5 | Trick 8] Player 3 (Team 1) played 10 of Hearts
+[Deal 5 | Trick 8] Player 4 (Team 2) played 9 of Hearts
+[Deal 5 | Trick 8] Player 1 (Team 1) played 9 of Clubs
+[Deal 5 | Trick 8] Winner: Player 2 (Team 2) | Tricks: T1=3, T2=5
+[Deal 5] Outcome: Team 2 won (3-5), +2 point(s) (Trump selector: Team 1)
+[Deal 5] Match Score -> Team 1: 0 | Team 2: 8
+[Deal 6] Player 2 (Team 2) selected trump suit: Hearts
+[Deal 6 | Trick 1] Player 2 (Team 2) played K of Clubs
+[Deal 6 | Trick 1] Player 3 (Team 1) played J of Clubs
+[Deal 6 | Trick 1] Player 4 (Team 2) played 8 of Clubs
+[Deal 6 | Trick 1] Player 1 (Team 1) played 7 of Clubs
+[Deal 6 | Trick 1] Winner: Player 2 (Team 2) | Tricks: T1=0, T2=1
+[Deal 6 | Trick 2] Player 2 (Team 2) played Q of Hearts
+[Deal 6 | Trick 2] Player 3 (Team 1) played J of Hearts
+[Deal 6 | Trick 2] Player 4 (Team 2) played 8 of Diamonds
+[Deal 6 | Trick 2] Player 1 (Team 1) played A of Hearts
+[Deal 6 | Trick 2] Winner: Player 1 (Team 1) | Tricks: T1=1, T2=1
+[Deal 6 | Trick 3] Player 1 (Team 1) played 7 of Diamonds
+[Deal 6 | Trick 3] Player 2 (Team 2) played Q of Diamonds
+[Deal 6 | Trick 3] Player 3 (Team 1) played 10 of Diamonds
+[Deal 6 | Trick 3] Player 4 (Team 2) played K of Diamonds
+[Deal 6 | Trick 3] Winner: Player 4 (Team 2) | Tricks: T1=1, T2=2
+[Deal 6 | Trick 4] Player 4 (Team 2) played A of Spades
+[Deal 6 | Trick 4] Player 1 (Team 1) played 7 of Spades
+[Deal 6 | Trick 4] Player 2 (Team 2) played 7 of Hearts
+[Deal 6 | Trick 4] Player 3 (Team 1) played Q of Spades
+[Deal 6 | Trick 4] Winner: Player 2 (Team 2) | Tricks: T1=1, T2=3
+[Deal 6 | Trick 5] Player 2 (Team 2) played J of Diamonds
+[Deal 6 | Trick 5] Player 3 (Team 1) played 10 of Hearts
+[Deal 6 | Trick 5] Player 4 (Team 2) played 9 of Diamonds
+[Deal 6 | Trick 5] Player 1 (Team 1) played A of Diamonds
+[Deal 6 | Trick 5] Winner: Player 3 (Team 1) | Tricks: T1=2, T2=3
+[Deal 6 | Trick 6] Player 3 (Team 1) played 10 of Clubs
+[Deal 6 | Trick 6] Player 4 (Team 2) played 10 of Spades
+[Deal 6 | Trick 6] Player 1 (Team 1) played Q of Clubs
+[Deal 6 | Trick 6] Player 2 (Team 2) played 9 of Clubs
+[Deal 6 | Trick 6] Winner: Player 1 (Team 1) | Tricks: T1=3, T2=3
+[Deal 6 | Trick 7] Player 1 (Team 1) played A of Clubs
+[Deal 6 | Trick 7] Player 2 (Team 2) played 8 of Hearts
+[Deal 6 | Trick 7] Player 3 (Team 1) played 9 of Spades
+[Deal 6 | Trick 7] Player 4 (Team 2) played J of Spades
+[Deal 6 | Trick 7] Winner: Player 2 (Team 2) | Tricks: T1=3, T2=4
+[Deal 6 | Trick 8] Player 2 (Team 2) played 9 of Hearts
+[Deal 6 | Trick 8] Player 3 (Team 1) played 8 of Spades
+[Deal 6 | Trick 8] Player 4 (Team 2) played K of Spades
+[Deal 6 | Trick 8] Player 1 (Team 1) played K of Hearts
+[Deal 6 | Trick 8] Winner: Player 1 (Team 1) | Tricks: T1=4, T2=4
+[Deal 6] Outcome: Draw (4-4). Next deal awards 2 points to winner.
+[Deal 6] Match Score -> Team 1: 0 | Team 2: 8
+[Deal 7] Player 3 (Team 1) selected trump suit: Clubs
+[Deal 7 | Trick 1] Player 3 (Team 1) played K of Diamonds
+[Deal 7 | Trick 1] Player 4 (Team 2) played A of Diamonds
+[Deal 7 | Trick 1] Player 1 (Team 1) played J of Diamonds
+[Deal 7 | Trick 1] Player 2 (Team 2) played Q of Diamonds
+[Deal 7 | Trick 1] Winner: Player 4 (Team 2) | Tricks: T1=0, T2=1
+[Deal 7 | Trick 2] Player 4 (Team 2) played K of Spades
+[Deal 7 | Trick 2] Player 1 (Team 1) played 9 of Spades
+[Deal 7 | Trick 2] Player 2 (Team 2) played A of Spades
+[Deal 7 | Trick 2] Player 3 (Team 1) played 10 of Spades
+[Deal 7 | Trick 2] Winner: Player 2 (Team 2) | Tricks: T1=0, T2=2
+[Deal 7 | Trick 3] Player 2 (Team 2) played K of Hearts
+[Deal 7 | Trick 3] Player 3 (Team 1) played A of Clubs
+[Deal 7 | Trick 3] Player 4 (Team 2) played 10 of Hearts
+[Deal 7 | Trick 3] Player 1 (Team 1) played Q of Hearts
+[Deal 7 | Trick 3] Winner: Player 3 (Team 1) | Tricks: T1=1, T2=2
+[Deal 7 | Trick 4] Player 3 (Team 1) played 10 of Diamonds
+[Deal 7 | Trick 4] Player 4 (Team 2) played 9 of Clubs
+[Deal 7 | Trick 4] Player 1 (Team 1) played 8 of Diamonds
+[Deal 7 | Trick 4] Player 2 (Team 2) played 7 of Diamonds
+[Deal 7 | Trick 4] Winner: Player 4 (Team 2) | Tricks: T1=1, T2=3
+[Deal 7 | Trick 5] Player 4 (Team 2) played J of Clubs
+[Deal 7 | Trick 5] Player 1 (Team 1) played 7 of Clubs
+[Deal 7 | Trick 5] Player 2 (Team 2) played K of Clubs
+[Deal 7 | Trick 5] Player 3 (Team 1) played 10 of Clubs
+[Deal 7 | Trick 5] Winner: Player 2 (Team 2) | Tricks: T1=1, T2=4
+[Deal 7 | Trick 6] Player 2 (Team 2) played Q of Clubs
+[Deal 7 | Trick 6] Player 3 (Team 1) played 8 of Clubs
+[Deal 7 | Trick 6] Player 4 (Team 2) played 7 of Hearts
+[Deal 7 | Trick 6] Player 1 (Team 1) played A of Hearts
+[Deal 7 | Trick 6] Winner: Player 2 (Team 2) | Tricks: T1=1, T2=5
+[Deal 7 | Trick 7] Player 2 (Team 2) played J of Hearts
+[Deal 7 | Trick 7] Player 3 (Team 1) played 9 of Diamonds
+[Deal 7 | Trick 7] Player 4 (Team 2) played 9 of Hearts
+[Deal 7 | Trick 7] Player 1 (Team 1) played 8 of Spades
+[Deal 7 | Trick 7] Winner: Player 2 (Team 2) | Tricks: T1=1, T2=6
+[Deal 7 | Trick 8] Player 2 (Team 2) played 8 of Hearts
+[Deal 7 | Trick 8] Player 3 (Team 1) played 7 of Spades
+[Deal 7 | Trick 8] Player 4 (Team 2) played J of Spades
+[Deal 7 | Trick 8] Player 1 (Team 1) played Q of Spades
+[Deal 7 | Trick 8] Winner: Player 2 (Team 2) | Tricks: T1=1, T2=7
+[Deal 7] Outcome: Team 2 won (1-7), +2 point(s) (Trump selector: Team 1)
+[Deal 7] Match Score -> Team 1: 0 | Team 2: 10
+=== Match Over: Team 2 wins (0 - 10) ===
