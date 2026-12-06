@@ -1,3 +1,4 @@
 omi
 *.o
 logs/*.log
+logs/*.txt
